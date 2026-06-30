@@ -1,0 +1,7 @@
+streamlit
+psutil
+pynvml
+pandas
+numpy
+requests
+plotly

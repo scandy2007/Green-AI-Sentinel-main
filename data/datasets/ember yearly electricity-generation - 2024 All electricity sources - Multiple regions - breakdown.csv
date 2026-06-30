@@ -1,0 +1,39 @@
+entity,entity_code,is_aggregate_entity,date,series,is_aggregate_series,generation_twh,generation_share_pct,generation_kwh_per_capita,generation_yoy_change_twh,generation_yoy_change_pct,generation_share_yoy_change_pct_points,generation_yoy_change_kwh_per_capita
+"India","IND",false,"2024","Bioenergy",false,22.25,1.09,15.33,-0.76,-3.3,-0.1,-0.52
+"India","IND",false,"2024","Coal",false,1517.9,74.16,1046.15,72.46,5.01,-0.79,49.94
+"India","IND",false,"2024","Gas",false,56.44,2.76,38.9,5.64,11.1,0.13,3.89
+"India","IND",false,"2024","Hydro",false,156.53,7.65,107.88,7.1,4.75,-0.1,4.89
+"India","IND",false,"2024","Nuclear",false,54.7,2.67,37.7,6.5,13.49,0.17,4.48
+"India","IND",false,"2024","Other fossil",false,4.09,0.2,2.82,0.24,6.23,0,0.17
+"India","IND",false,"2024","Solar",false,153.27,7.49,105.64,27.65,22.01,0.98,19.06
+"India","IND",false,"2024","Total generation",true,2046.72,100,1410.62,118.26,6.13,0,81.51
+"India","IND",false,"2024","Wind",false,81.54,3.98,56.2,-0.57,-0.69,-0.28,-0.39
+"United States","USA",false,"2024","Bioenergy",false,46.42,1.06,134.38,-0.78,-1.65,-0.05,-2.26
+"United States","USA",false,"2024","Coal",false,652.16,14.85,1887.98,-22.95,-3.4,-1.02,-66.44
+"United States","USA",false,"2024","Gas",false,1869.9,42.58,5413.31,63.84,3.53,0.12,184.81
+"United States","USA",false,"2024","Hydro",false,237.04,5.4,686.22,-1.97,-0.82,-0.22,-5.7
+"United States","USA",false,"2024","Nuclear",false,781.86,17.81,2263.46,6.99,0.9,-0.41,20.24
+"United States","USA",false,"2024","Other fossil",false,30.47,0.69,88.21,-2.66,-8.03,-0.09,-7.7
+"United States","USA",false,"2024","Other renewables",false,17.52,0.4,50.72,-0.93,-5.04,-0.03,-2.69
+"United States","USA",false,"2024","Solar",false,303.75,6.92,879.35,64.81,27.12,1.3,187.62
+"United States","USA",false,"2024","Total generation",true,4391.02,100,12711.88,137.11,3.22,0,396.93
+"United States","USA",false,"2024","Wind",false,451.9,10.29,1308.24,30.76,7.3,0.39,89.05
+"China","CHN",false,"2024","Bioenergy",false,208.5,2.07,146.9,10.3,5.2,-0.03,7.26
+"China","CHN",false,"2024","Coal",false,5827.6,57.77,4105.91,74.86,1.3,-3.06,52.74
+"China","CHN",false,"2024","Gas",false,320.72,3.18,225.97,22.92,7.7,0.03,16.15
+"China","CHN",false,"2024","Hydro",false,1354.25,13.43,954.15,128.25,10.46,0.47,90.36
+"China","CHN",false,"2024","Nuclear",false,450.85,4.47,317.65,16.13,3.71,-0.13,11.36
+"China","CHN",false,"2024","Other fossil",false,88.88,0.88,62.62,11.91,15.47,0.07,8.39
+"China","CHN",false,"2024","Solar",false,839.04,8.32,591.16,254.89,43.63,2.14,179.59
+"China","CHN",false,"2024","Total generation",true,10086.88,100,7106.83,630.43,6.67,0,444.18
+"China","CHN",false,"2024","Wind",false,997.04,9.88,702.48,111.17,12.55,0.51,78.33
+"EU",,true,"2024","Bioenergy",false,156.85,5.67,348.35,0.01,0.01,-0.13,0.02
+"EU",,true,"2024","Coal",false,270.95,9.79,601.76,-47.64,-14.95,-1.99,-105.81
+"EU",,true,"2024","Gas",false,432.11,15.62,959.69,-22.72,-5,-1.2,-50.46
+"EU",,true,"2024","Hydro",false,369.68,13.36,821.04,39.24,11.88,1.14,87.15
+"EU",,true,"2024","Nuclear",false,649.55,23.48,1442.61,29.95,4.83,0.57,66.52
+"EU",,true,"2024","Other fossil",false,89.11,3.22,197.91,-1.97,-2.16,-0.15,-4.38
+"EU",,true,"2024","Other renewables",false,6.68,0.24,14.84,-0.04,-0.6,-0.01,-0.09
+"EU",,true,"2024","Solar",false,307.07,11.1,681.98,53.03,20.87,1.7,117.78
+"EU",,true,"2024","Total generation",true,2766.98,100,6145.3,63.01,2.33,0,139.94
+"EU",,true,"2024","Wind",false,484.98,17.53,1077.11,13.15,2.79,0.08,29.21

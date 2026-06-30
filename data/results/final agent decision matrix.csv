@@ -1,0 +1,5 @@
+Mode,Carbon,Time,Utility,Note
+Spatial Shift,109.7856,8.5,-4.574280000000001,Migrate to Sweden (Renewable Grid).
+Hardware Throttling,1881.132,8.8,-93.1446,Cap GPU at 250W. Saves ~30% energy.
+Temporal Shift,2325.7631999999994,27.0,-115.55815999999997,Delay to 01:00 IST for wind peak.
+Immediate,2736.1919999999996,8.0,-135.8896,Execute now at full power.

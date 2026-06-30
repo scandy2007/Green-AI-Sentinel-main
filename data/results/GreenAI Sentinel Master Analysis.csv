@@ -1,0 +1,252 @@
+Region/Country,Date,Month,Carbon_Intensity_gCO2_per_kWh,Strategy
+Canada,2023-01-01 00:00:00,January,160.37,
+Canada,2023-02-01 00:00:00,February,149.25,
+Canada,2023-03-01 00:00:00,March,153.36,
+Canada,2023-04-01 00:00:00,April,153.97,
+Canada,2023-05-01 00:00:00,May,156.2,
+Canada,2023-06-01 00:00:00,June,176.84,
+Canada,2023-07-01 00:00:00,July,200.45,
+Canada,2023-08-01 00:00:00,August,193.98,
+Canada,2023-09-01 00:00:00,September,187.5,
+Canada,2023-10-01 00:00:00,October,178.8,
+Canada,2023-11-01 00:00:00,November,179.24,
+Canada,2023-12-01 00:00:00,December,178.15,
+Canada,2024-01-01 00:00:00,January,182.54,
+Canada,2024-02-01 00:00:00,February,178.05,
+Canada,2024-03-01 00:00:00,March,176.14,
+Canada,2024-04-01 00:00:00,April,167.87,
+Canada,2024-05-01 00:00:00,May,184.3,
+Canada,2024-06-01 00:00:00,June,165.53,
+Canada,2024-07-01 00:00:00,July,196.57,
+Canada,2024-08-01 00:00:00,August,201.35,
+Canada,2024-09-01 00:00:00,September,193.5,
+Canada,2024-10-01 00:00:00,October,185.78,
+Canada,2024-11-01 00:00:00,November,180.43,
+Canada,2024-12-01 00:00:00,December,174.35,
+Canada,2025-01-01 00:00:00,January,171.66,
+Canada,2025-02-01 00:00:00,February,187.71,
+Canada,2025-03-01 00:00:00,March,166.81,
+Canada,2025-04-01 00:00:00,April,160.49,
+Canada,2025-05-01 00:00:00,May,153.25,
+Canada,2025-06-01 00:00:00,June,178.18,
+Canada,2025-07-01 00:00:00,July,211.16,
+Canada,2025-08-01 00:00:00,August,216.31,
+Canada,2025-09-01 00:00:00,September,213.1,
+Canada,2025-10-01 00:00:00,October,210.77,
+Canada,2025-11-01 00:00:00,November,200.63,
+France,2023-01-01 00:00:00,January,58.62,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-02-01 00:00:00,February,73.12,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-03-01 00:00:00,March,57.85,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-04-01 00:00:00,April,37.58,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-05-01 00:00:00,May,30.08,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-06-01 00:00:00,June,39.16,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-07-01 00:00:00,July,39.37,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-08-01 00:00:00,August,38.69,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-09-01 00:00:00,September,31.16,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-10-01 00:00:00,October,28.2,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-11-01 00:00:00,November,42.64,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2023-12-01 00:00:00,December,41.86,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-01-01 00:00:00,January,45.73,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-02-01 00:00:00,February,40.76,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-03-01 00:00:00,March,39.44,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-04-01 00:00:00,April,23.36,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-05-01 00:00:00,May,20.93,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-06-01 00:00:00,June,22.38,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-07-01 00:00:00,July,24.5,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-08-01 00:00:00,August,24.59,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-09-01 00:00:00,September,25.99,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-10-01 00:00:00,October,24.36,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-11-01 00:00:00,November,44.08,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2024-12-01 00:00:00,December,38.62,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-01-01 00:00:00,January,45.22,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-02-01 00:00:00,February,49.54,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-03-01 00:00:00,March,36.3,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-04-01 00:00:00,April,24.67,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-05-01 00:00:00,May,22.41,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-06-01 00:00:00,June,26.14,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-07-01 00:00:00,July,27.64,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-08-01 00:00:00,August,27.52,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-09-01 00:00:00,September,21.81,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-10-01 00:00:00,October,28.25,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-11-01 00:00:00,November,39.66,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2025-12-01 00:00:00,December,39.57,Consistently low carbon; ideal for Spatial Shifting from any India window.
+France,2026-01-01 00:00:00,January,,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Global Shift Window,,18:00 IST,32.0,Shift India peak to Sweden/France
+India,2023-01-01 00:00:00,January,712.55,High Coal reliance; Avoid if global alternative available.
+India,2023-02-01 00:00:00,February,713.19,High Coal reliance; Avoid if global alternative available.
+India,2023-03-01 00:00:00,March,717.72,Standard Local Window.
+India,2023-04-01 00:00:00,April,722.7,Standard Local Window.
+India,2023-05-01 00:00:00,May,686.86,Standard Local Window.
+India,2023-06-01 00:00:00,June,663.19,Standard Local Window.
+India,2023-07-01 00:00:00,July,636.95,Standard Local Window.
+India,2023-08-01 00:00:00,August,627.08,Highest Internal Renewable Share; Best for local training.
+India,2023-09-01 00:00:00,September,662.5,Highest Internal Renewable Share; Best for local training.
+India,2023-10-01 00:00:00,October,714.01,Standard Local Window.
+India,2023-11-01 00:00:00,November,731.77,Standard Local Window.
+India,2023-12-01 00:00:00,December,722.7,Standard Local Window.
+India,2024-01-01 00:00:00,January,739.44,High Coal reliance; Avoid if global alternative available.
+India,2024-02-01 00:00:00,February,724.3,High Coal reliance; Avoid if global alternative available.
+India,2024-03-01 00:00:00,March,717.05,Standard Local Window.
+India,2024-04-01 00:00:00,April,718.67,Standard Local Window.
+India,2024-05-01 00:00:00,May,686.81,Standard Local Window.
+India,2024-06-01 00:00:00,June,671.18,Standard Local Window.
+India,2024-07-01 00:00:00,July,631.79,Standard Local Window.
+India,2024-08-01 00:00:00,August,614.38,Highest Internal Renewable Share; Best for local training.
+India,2024-09-01 00:00:00,September,618.85,Highest Internal Renewable Share; Best for local training.
+India,2024-10-01 00:00:00,October,682.65,Standard Local Window.
+India,2024-11-01 00:00:00,November,702.13,Standard Local Window.
+India,2024-12-01 00:00:00,December,695.83,Standard Local Window.
+India,2025-01-01 00:00:00,January,699.78,High Coal reliance; Avoid if global alternative available.
+India,2025-02-01 00:00:00,February,702.87,High Coal reliance; Avoid if global alternative available.
+India,2025-03-01 00:00:00,March,691.31,Standard Local Window.
+India,2025-04-01 00:00:00,April,676.53,Standard Local Window.
+India,2025-05-01 00:00:00,May,642.6,Standard Local Window.
+India,2025-06-01 00:00:00,June,611.42,Standard Local Window.
+India,2025-07-01 00:00:00,July,580.02,Standard Local Window.
+India,2025-08-01 00:00:00,August,587.52,Highest Internal Renewable Share; Best for local training.
+India,2025-09-01 00:00:00,September,590.8,Highest Internal Renewable Share; Best for local training.
+India,2025-10-01 00:00:00,October,621.11,Standard Local Window.
+India,2025-11-01 00:00:00,November,659.97,Standard Local Window.
+India,2025-12-01 00:00:00,December,676.07,Standard Local Window.
+India (Daily Peak),,18:00 - 21:00 IST,808.4766666666666,Standard Local Window.
+India (Solar Peak),,11:00 - 15:00 IST,606.3575,Standard Local Window.
+India-East,,Annual Average (Proj),774.7901388888888,Standard Local Window.
+India-NE,,Annual Average (Proj),471.6113888888888,Standard Local Window.
+India-North,,Annual Average (Proj),660.2559444444444,Standard Local Window.
+India-South,,Annual Average (Proj),552.4590555555554,Standard Local Window.
+India-West,,Annual Average (Proj),707.4170833333333,Standard Local Window.
+Norway,2023-01-01 00:00:00,January,27.6,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-02-01 00:00:00,February,26.77,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-03-01 00:00:00,March,27.76,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-04-01 00:00:00,April,29.54,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-05-01 00:00:00,May,25.81,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-06-01 00:00:00,June,25.48,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-07-01 00:00:00,July,28.44,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-08-01 00:00:00,August,30.83,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-09-01 00:00:00,September,28.91,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-10-01 00:00:00,October,29.07,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-11-01 00:00:00,November,28.02,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2023-12-01 00:00:00,December,28.53,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-01-01 00:00:00,January,27.76,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-02-01 00:00:00,February,27.42,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-03-01 00:00:00,March,28.27,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-04-01 00:00:00,April,28.74,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-05-01 00:00:00,May,30.41,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-06-01 00:00:00,June,28.88,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-07-01 00:00:00,July,30.58,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-08-01 00:00:00,August,28.65,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-09-01 00:00:00,September,28.24,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-10-01 00:00:00,October,27.8,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-11-01 00:00:00,November,27.25,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2024-12-01 00:00:00,December,26.5,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-01-01 00:00:00,January,26.71,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-02-01 00:00:00,February,26.64,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-03-01 00:00:00,March,27.16,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-04-01 00:00:00,April,27.03,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-05-01 00:00:00,May,24.15,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-06-01 00:00:00,June,25.94,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-07-01 00:00:00,July,26.22,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-08-01 00:00:00,August,26.78,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-09-01 00:00:00,September,28.34,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-10-01 00:00:00,October,26.58,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-11-01 00:00:00,November,27.05,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2025-12-01 00:00:00,December,27.29,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Norway,2026-01-01 00:00:00,January,,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-01-01 00:00:00,January,28.59,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-02-01 00:00:00,February,28.18,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-03-01 00:00:00,March,30.48,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-04-01 00:00:00,April,28.86,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-05-01 00:00:00,May,27.03,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-06-01 00:00:00,June,23.58,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-07-01 00:00:00,July,22.35,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-08-01 00:00:00,August,21.37,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-09-01 00:00:00,September,20.35,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-10-01 00:00:00,October,21.0,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-11-01 00:00:00,November,26.11,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2023-12-01 00:00:00,December,28.03,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-01-01 00:00:00,January,25.47,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-02-01 00:00:00,February,23.47,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-03-01 00:00:00,March,27.03,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-04-01 00:00:00,April,27.44,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-05-01 00:00:00,May,26.94,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-06-01 00:00:00,June,23.77,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-07-01 00:00:00,July,23.51,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-08-01 00:00:00,August,20.18,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-09-01 00:00:00,September,20.31,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-10-01 00:00:00,October,19.8,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-11-01 00:00:00,November,23.49,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2024-12-01 00:00:00,December,21.82,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-01-01 00:00:00,January,24.11,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-02-01 00:00:00,February,26.13,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-03-01 00:00:00,March,23.45,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-04-01 00:00:00,April,25.32,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-05-01 00:00:00,May,25.06,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-06-01 00:00:00,June,21.94,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-07-01 00:00:00,July,23.1,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-08-01 00:00:00,August,21.85,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-09-01 00:00:00,September,21.47,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-10-01 00:00:00,October,23.73,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-11-01 00:00:00,November,24.51,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2025-12-01 00:00:00,December,23.78,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Sweden,2026-01-01 00:00:00,January,,Consistently low carbon; ideal for Spatial Shifting from any India window.
+Switzerland,2023-01-01 00:00:00,January,55.94,
+Switzerland,2023-02-01 00:00:00,February,64.26,
+Switzerland,2023-03-01 00:00:00,March,57.04,
+Switzerland,2023-04-01 00:00:00,April,55.03,
+Switzerland,2023-05-01 00:00:00,May,57.59,
+Switzerland,2023-06-01 00:00:00,June,50.08,
+Switzerland,2023-07-01 00:00:00,July,47.35,
+Switzerland,2023-08-01 00:00:00,August,48.53,
+Switzerland,2023-09-01 00:00:00,September,46.62,
+Switzerland,2023-10-01 00:00:00,October,51.5,
+Switzerland,2023-11-01 00:00:00,November,49.05,
+Switzerland,2023-12-01 00:00:00,December,51.02,
+Switzerland,2024-01-01 00:00:00,January,50.46,
+Switzerland,2024-02-01 00:00:00,February,55.08,
+Switzerland,2024-03-01 00:00:00,March,51.89,
+Switzerland,2024-04-01 00:00:00,April,50.39,
+Switzerland,2024-05-01 00:00:00,May,55.91,
+Switzerland,2024-06-01 00:00:00,June,49.79,
+Switzerland,2024-07-01 00:00:00,July,42.92,
+Switzerland,2024-08-01 00:00:00,August,45.57,
+Switzerland,2024-09-01 00:00:00,September,49.77,
+Switzerland,2024-10-01 00:00:00,October,51.32,
+Switzerland,2024-11-01 00:00:00,November,53.07,
+Switzerland,2024-12-01 00:00:00,December,55.36,
+Switzerland,2025-01-01 00:00:00,January,56.67,
+Switzerland,2025-02-01 00:00:00,February,57.47,
+Switzerland,2025-03-01 00:00:00,March,60.0,
+Switzerland,2025-04-01 00:00:00,April,58.18,
+Switzerland,2025-05-01 00:00:00,May,56.57,
+Switzerland,2025-06-01 00:00:00,June,52.63,
+Switzerland,2025-07-01 00:00:00,July,57.99,
+Switzerland,2025-08-01 00:00:00,August,56.39,
+Switzerland,2025-09-01 00:00:00,September,54.2,
+Switzerland,2025-10-01 00:00:00,October,60.08,
+Switzerland,2025-11-01 00:00:00,November,62.5,
+Switzerland,2025-12-01 00:00:00,December,66.24,
+Switzerland,2026-01-01 00:00:00,January,,
+World,2023-01-01 00:00:00,January,501.94,
+World,2023-02-01 00:00:00,February,504.59,
+World,2023-03-01 00:00:00,March,496.3,
+World,2023-04-01 00:00:00,April,482.96,
+World,2023-05-01 00:00:00,May,484.6,
+World,2023-06-01 00:00:00,June,503.47,
+World,2023-07-01 00:00:00,July,510.9,
+World,2023-08-01 00:00:00,August,507.01,
+World,2023-09-01 00:00:00,September,495.81,
+World,2023-10-01 00:00:00,October,485.83,
+World,2023-11-01 00:00:00,November,492.15,
+World,2023-12-01 00:00:00,December,509.43,
+World,2024-01-01 00:00:00,January,504.72,
+World,2024-02-01 00:00:00,February,499.19,
+World,2024-03-01 00:00:00,March,483.6,
+World,2024-04-01 00:00:00,April,468.07,
+World,2024-05-01 00:00:00,May,463.32,
+World,2024-06-01 00:00:00,June,471.52,
+World,2024-07-01 00:00:00,July,483.73,
+World,2024-08-01 00:00:00,August,494.22,
+World,2024-09-01 00:00:00,September,490.47,
+World,2024-10-01 00:00:00,October,477.16,
+World,2024-11-01 00:00:00,November,489.52,
+World,2024-12-01 00:00:00,December,496.45,
